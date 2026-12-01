@@ -1,0 +1,5 @@
+{
+ "version": "2.45.1",
+ "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.45.1",
+ "notes": "トップの地図の診療科プルダウンから件数表示を外した（数字が大きく読みにくいため）。"
+}
