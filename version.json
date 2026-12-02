@@ -1,5 +1,5 @@
 {
- "version": "2.45.1",
- "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.45.1",
- "notes": "トップの地図の診療科プルダウンから件数表示を外した（数字が大きく読みにくいため）。"
+ "version": "2.46.0",
+ "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.0",
+ "notes": "条件で探すページを追加（日曜に診療・土曜の午後に診療・平日の夜19時以降に診療。全国・47都道府県・5件以上の市区町村。施設ID順、通常期の診療時間である旨の注記つき）。読みもの「【2026〜2027年版】年末年始の休日当番医・相談窓口の探し方」を追加。トップ・県ページ・市区町村×診療科ページから小さなリンク、サイトマップ（lastmod）に追加。"
 }
