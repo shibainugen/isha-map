@@ -1,5 +1,5 @@
 {
- "version": "2.46.3",
- "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.3",
- "notes": "山下医院（川下町）の電話と地図ピン、もう1件の山下医院の電話、南あわじ市国保灘診療所の公式URL、公式URLの誤り9件を修正。幅480px以下でメニューを2行に折り返す変更（2.46.2）を含む。"
+ "version": "2.46.4",
+ "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.4",
+ "notes": "山下医院（川下町）の住所に４４９を追加。南あわじ市国保灘診療所の電話を0799-56-0655、午後の診療を14:00-16:00（月・金）に修正。宇治市休日急病診療所の電話を0774-39-9430に修正。"
 }
