@@ -1,5 +1,5 @@
 {
- "version": "2.46.1",
- "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.1",
- "notes": "つじ内科クリニックを非表示（410）。サイトマップと一覧からも外す。"
+ "version": "2.46.2",
+ "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.2",
+ "notes": "幅480px以下のとき、ヘッダーのメニュー（地図で探す／症状から／駅から／診療科から／休日・夜間）を横スクロールせず2行に折り返す。"
 }
