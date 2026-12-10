@@ -1,5 +1,5 @@
 {
- "version": "2.46.6",
- "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.6",
- "notes": "公式サイトURLの誤りを修正（76件：直す74件、公式サイトが見つからない・短縮リンクの2件はURLの欄を空に）。"
+ "version": "2.46.7",
+ "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.7",
+ "notes": "市区町村×診療科ページのうち掲載が2件以下の8,780ページを検索に載せない（noindex,follow）にし、サイトマップからも外す。ページ自体は残す。"
 }
