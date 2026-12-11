@@ -1,5 +1,5 @@
 {
- "version": "2.46.8",
- "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.8",
- "notes": "医療機関のページに、届け出のデータから作れる事実のまとめ（休診日、土曜・日曜・夜・祝日の届け出、平日の診療日数、診療時間の幅、同じ市区町村で同じ診療科の件数、最寄り駅の周辺の件数）を足す。"
+ "version": "2.46.9",
+ "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.9",
+ "notes": "都道府県のページと駅のページに、概況（件数、病院と診療所の内訳、診療科ごとの件数、土曜・日曜・19時以降の届け出など）を足す。駅のページには同じ市区町村の近い駅と、その市区町村の診療科ページへの案内も足す。"
 }
