@@ -1,5 +1,5 @@
 {
- "version": "2.46.9",
- "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.9",
- "notes": "都道府県のページと駅のページに、概況（件数、病院と診療所の内訳、診療科ごとの件数、土曜・日曜・19時以降の届け出など）を足す。駅のページには同じ市区町村の近い駅と、その市区町村の診療科ページへの案内も足す。"
+ "version": "2.46.10",
+ "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.10",
+ "notes": "地図のあるページに埋め込まれていた地図の区画一覧（約190KB）を外部ファイル data/tiles/map-index.json に出し、2回目以降はブラウザの保存を使えるようにする。ファイルが無いときは今までどおり埋め込む。"
 }
