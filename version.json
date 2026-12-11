@@ -1,5 +1,5 @@
 {
- "version": "2.46.7",
- "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.7",
- "notes": "市区町村×診療科ページのうち掲載が2件以下の8,780ページを検索に載せない（noindex,follow）にし、サイトマップからも外す。ページ自体は残す。"
+ "version": "2.46.8",
+ "zip": "https://raw.githubusercontent.com/shibainugen/isha-map/release/aoba-isha-map.zip?v=2.46.8",
+ "notes": "医療機関のページに、届け出のデータから作れる事実のまとめ（休診日、土曜・日曜・夜・祝日の届け出、平日の診療日数、診療時間の幅、同じ市区町村で同じ診療科の件数、最寄り駅の周辺の件数）を足す。"
 }
